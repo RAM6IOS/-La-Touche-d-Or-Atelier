@@ -1,0 +1,6 @@
+{
+  "name": "La Touche d'Or — Atelier Blida",
+  "description": "Gestion complète d'atelier de couture sur mesure : tableau de bord, suivi de production Kanban en 12 étapes, mesures, clientes et paiements.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

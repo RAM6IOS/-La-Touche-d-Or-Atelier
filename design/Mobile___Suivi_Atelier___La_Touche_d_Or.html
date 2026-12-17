@@ -1,0 +1,347 @@
+<!DOCTYPE html><html lang="fr" dir="ltr"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Atelier Mobile — La Touche d&#39;Or</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="7e65e485803cca77===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'antique-gold': '#B08D44',
+        'champagne-beige': '#EDE1CF',
+        'warm-ivory': '#FAF7F2',
+        'deep-charcoal': '#1F1E1C',
+        'success': '#276749',
+        'on-success': '#FFFFFF',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#14532D',
+        'warning': '#92400E',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#78350F',
+        'light-primary': '#715517',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#8C6D2E',
+        'light-on-primary-container': '#FFF7EE',
+        'light-secondary': '#605E5B',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#E6E2DE',
+        'light-on-secondary-container': '#31302E',
+        'light-tertiary': '#425983',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#D7E3FF',
+        'light-on-tertiary-container': '#173057',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FCF9F4',
+        'light-on-background': '#1C1C19',
+        'light-surface': '#FCF9F4',
+        'light-surface-dim': '#DCDAD5',
+        'light-surface-bright': '#FCF9F4',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F6F3EE',
+        'light-surface-container': '#F0EDE9',
+        'light-surface-container-high': '#EBE8E3',
+        'light-surface-container-highest': '#E5E2DD',
+        'light-on-surface': '#1C1C19',
+        'light-surface-variant': '#EDE1CF',
+        'light-on-surface-variant': '#4E4639',
+        'light-outline': '#7F7667',
+        'light-outline-variant': '#D1C5B4',
+        'light-inverse-surface': '#31302D',
+        'light-inverse-on-surface': '#F3F0EB',
+        'light-inverse-primary': '#E8C179',
+        'dark-primary': '#E8C179',
+        'dark-on-primary': '#412D00',
+        'dark-primary-container': '#8C6D2E',
+        'dark-on-primary-container': '#FFF7EE',
+        'dark-secondary': '#CAC6C2',
+        'dark-on-secondary': '#31302E',
+        'dark-secondary-container': '#4D4B49',
+        'dark-on-secondary-container': '#E6E2DE',
+        'dark-tertiary': '#B0C7F7',
+        'dark-on-tertiary': '#173057',
+        'dark-tertiary-container': '#2F476F',
+        'dark-on-tertiary-container': '#D7E3FF',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#131411',
+        'dark-on-background': '#E5E2DD',
+        'dark-surface': '#131411',
+        'dark-surface-dim': '#131411',
+        'dark-surface-bright': '#3A3936',
+        'dark-surface-container-lowest': '#0E0E0C',
+        'dark-surface-container-low': '#1C1C19',
+        'dark-surface-container': '#20201D',
+        'dark-surface-container-high': '#2A2A27',
+        'dark-surface-container-highest': '#353532',
+        'dark-on-surface': '#E5E2DD',
+        'dark-surface-variant': '#4E4639',
+        'dark-on-surface-variant': '#D1C5B4',
+        'dark-outline': '#9A8F80',
+        'dark-outline-variant': '#4E4639',
+        'dark-inverse-surface': '#E5E2DD',
+        'dark-inverse-on-surface': '#31302D',
+        'dark-inverse-primary': '#775A1C',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '6px',
+        'md': '10px',
+        'lg': '14px',
+        'xl': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '32px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Playfair"', 'sans-serif'],
+        'headline': ['"Playfair"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-md': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-sm': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&amp;family=Playfair:wght@500;600;700&amp;family=Spline+Sans+Mono:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col bg-light-surface pb-20">
+    <!-- Mobile Top Header -->
+    <header class="bg-deep-charcoal text-light-inverse-on-surface px-4 py-3.5 flex items-center justify-between gap-3 sticky top-0 z-20">
+      <div class="flex items-center gap-2.5">
+        <div class="w-8 h-8 rounded bg-antique-gold text-deep-charcoal flex items-center justify-center font-headline font-bold text-label-lg">TO</div>
+        <div>
+          <h1 data-design-text-token="title-md" class="font-headline text-title-md text-light-inverse-on-surface leading-tight">La Touche d&#39;Or</h1>
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant leading-tight">Samira · Atelier Blida</p>
+        </div>
+      </div>
+      <button type="button" onclick="toggleMobileRtl()" class="px-2.5 py-1 rounded border border-dark-outline-variant text-dark-on-surface-variant font-label text-label-sm">
+        FR / عربي
+      </button>
+    </header>
+
+    <!-- Search Bar -->
+    <div class="px-4 pt-4 pb-2">
+      <label data-component-id="input-field-search" data-component-type="input-field" data-component-variant="search" class="relative flex items-center">
+        <span class="material-symbols-outlined text-[18px] text-light-on-surface-variant absolute start-3 pointer-events-none" aria-hidden="true">search</span>
+        <input type="search" placeholder="Chercher cliente ou réf. LTO-..." oninput="filterMobileCards(this.value)" class="w-full rounded border border-light-outline-variant bg-light-surface-container-lowest ps-9 pe-3.5 py-2 text-body-md text-light-on-surface placeholder:text-light-outline focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+      </label>
+    </div>
+
+    <!-- Segmented View Tabs -->
+    <div class="px-4 py-2 grid grid-cols-3 gap-2">
+      <button type="button" onclick="switchTab(&#39;orders&#39;, this)" class="mob-tab py-2 rounded bg-light-primary text-light-on-primary font-label text-label-md">Commandes</button>
+      <button type="button" onclick="switchTab(&#39;tasks&#39;, this)" class="mob-tab py-2 rounded bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface-variant font-label text-label-md">Tâches (4)</button>
+      <button type="button" onclick="switchTab(&#39;clients&#39;, this)" class="mob-tab py-2 rounded bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface-variant font-label text-label-md">Clientes</button>
+    </div>
+
+    <!-- Tab 1: Quick Order Status Updates -->
+    <main id="tab-orders" class="px-4 py-2 flex flex-col gap-3">
+      <div class="flex items-center justify-between">
+        <h2 data-design-text-token="display-md-mobile" class="font-headline text-headline-md text-light-on-surface">Mises à jour rapides</h2>
+        <span class="font-mono text-mono-sm text-light-on-surface-variant">3 actives</span>
+      </div>
+
+      <article class="mob-card bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-4 flex flex-col gap-3">
+        <div class="flex items-center justify-between">
+          <span class="font-mono text-mono-sm text-light-primary tabular-nums">LTO-2026-0412</span>
+          <span class="px-2.5 py-0.5 rounded-full bg-light-surface-variant text-light-on-surface-variant font-label text-label-sm stage-label">Essayage</span>
+        </div>
+        <div>
+          <p class="font-title text-title-md text-light-on-surface">Mme Yasmine Benali</p>
+          <p class="font-body text-body-sm text-light-on-surface-variant">Karakou Velours Émeraude · Livraison 20/12</p>
+        </div>
+        <button type="button" onclick="advanceMobileStage(this, &#39;Retouches&#39;)" class="w-full py-2 rounded bg-light-primary text-light-on-primary font-label text-label-md flex items-center justify-center gap-1.5">
+          <span>Passer à Retouches</span>
+          <span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+        </button>
+      </article>
+
+      <article class="mob-card bg-light-surface-container-lowest border border-light-error rounded-md p-4 flex flex-col gap-3">
+        <div class="flex items-center justify-between">
+          <span class="font-mono text-mono-sm text-light-primary tabular-nums">LTO-2026-0409</span>
+          <span class="px-2.5 py-0.5 rounded-full bg-light-error-container text-light-on-error-container font-label text-label-sm stage-label">Retard · Broderie</span>
+        </div>
+        <div>
+          <p class="font-title text-title-md text-light-on-surface">Mme Meriem Haddad</p>
+          <p class="font-body text-body-sm text-light-on-surface-variant">Blousa Oranaise Perles · Solde 22 000 DZD</p>
+        </div>
+        <button type="button" onclick="advanceMobileStage(this, &#39;Essayage&#39;)" class="w-full py-2 rounded bg-light-primary text-light-on-primary font-label text-label-md flex items-center justify-center gap-1.5">
+          <span>Passer à Essayage</span>
+          <span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+        </button>
+      </article>
+
+      <article class="mob-card bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-4 flex flex-col gap-3">
+        <div class="flex items-center justify-between">
+          <span class="font-mono text-mono-sm text-light-primary tabular-nums">LTO-2026-0418</span>
+          <span class="px-2.5 py-0.5 rounded-full bg-success-container text-on-success-container font-label text-label-sm stage-label">Prêt à livrer</span>
+        </div>
+        <div>
+          <p class="font-title text-title-md text-light-on-surface">Mme Sonia Rahmani</p>
+          <p class="font-body text-body-sm text-light-on-surface-variant">Robe Berbère Kabyle · Payé intégralement</p>
+        </div>
+        <button type="button" onclick="advanceMobileStage(this, &#39;Livré&#39;)" class="w-full py-2 rounded border border-light-outline-variant bg-light-surface-container-low text-light-on-surface font-label text-label-md flex items-center justify-center gap-1.5">
+          <span>Marquer comme livré</span>
+          <span class="material-symbols-outlined text-[16px]">check</span>
+        </button>
+      </article>
+    </main>
+
+    <!-- Tab 2: Today's Tasks -->
+    <section id="tab-tasks" hidden class="px-4 py-2 flex flex-col gap-3">
+      <h2 class="font-headline text-headline-md text-light-on-surface">Tâches atelier du jour</h2>
+      <label class="flex items-start gap-3 p-3.5 rounded-md bg-light-surface-container-lowest border border-light-outline-variant">
+        <input type="checkbox" checked class="mt-0.5 rounded border-light-outline text-light-primary">
+        <div class="text-body-sm">
+          <p class="font-medium text-light-on-surface line-through">Valider coupe Karakou LTO-2026-0412</p>
+          <p class="text-light-on-surface-variant">09h30 · Maître Samira</p>
+        </div>
+      </label>
+      <label class="flex items-start gap-3 p-3.5 rounded-md bg-light-surface-container-lowest border border-light-outline-variant">
+        <input type="checkbox" class="mt-0.5 rounded border-light-outline text-light-primary">
+        <div class="text-body-sm">
+          <p class="font-medium text-light-on-surface">Essayage Mme Yasmine Benali</p>
+          <p class="text-light-on-surface-variant">14h30 · Salon privé</p>
+        </div>
+      </label>
+      <label class="flex items-start gap-3 p-3.5 rounded-md bg-light-surface-container-lowest border border-light-outline-variant">
+        <input type="checkbox" class="mt-0.5 rounded border-light-outline text-light-primary">
+        <div class="text-body-sm">
+          <p class="font-medium text-light-on-surface">Finition perlage Blousa LTO-2026-0409</p>
+          <p class="text-light-on-surface-variant">Priorité retard · Amina Ziani</p>
+        </div>
+      </label>
+    </section>
+
+    <!-- Tab 3: Customer Search & Quick Profile -->
+    <section id="tab-clients" hidden class="px-4 py-2 flex flex-col gap-3">
+      <h2 class="font-headline text-headline-md text-light-on-surface">Répertoire clientes</h2>
+      <article class="mob-card bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-4 flex items-center justify-between gap-3">
+        <div>
+          <p class="font-title text-title-md text-light-on-surface">Mme Yasmine Benali</p>
+          <p class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">0554 12 89 34 · Poitrine 94 cm</p>
+        </div>
+        <span class="px-2.5 py-1 rounded-full bg-light-surface-variant text-light-on-surface-variant font-label text-label-sm">3 cmd</span>
+      </article>
+      <article class="mob-card bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-4 flex items-center justify-between gap-3">
+        <div>
+          <p class="font-title text-title-md text-light-on-surface">Mme Kenza Mansouri</p>
+          <p class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">0661 45 20 11 · Poitrine 90 cm</p>
+        </div>
+        <span class="px-2.5 py-1 rounded-full bg-light-surface-variant text-light-on-surface-variant font-label text-label-sm">2 cmd</span>
+      </article>
+    </section>
+
+    <!-- Bottom Navigation -->
+    <nav class="fixed bottom-0 inset-x-0 bg-light-surface-container-lowest border-t border-light-outline-variant px-2 py-2 grid grid-cols-4 gap-1 z-30">
+      <button type="button" onclick="switchTab(&#39;orders&#39;, document.querySelectorAll(&#39;.mob-tab&#39;)[0])" class="flex flex-col items-center gap-0.5 text-light-primary">
+        <span class="material-symbols-outlined text-[20px]">receipt_long</span>
+        <span class="font-label text-label-sm">Commandes</span>
+      </button>
+      <button type="button" onclick="switchTab(&#39;tasks&#39;, document.querySelectorAll(&#39;.mob-tab&#39;)[1])" class="flex flex-col items-center gap-0.5 text-light-on-surface-variant">
+        <span class="material-symbols-outlined text-[20px]">task_alt</span>
+        <span class="font-label text-label-sm">Tâches</span>
+      </button>
+      <button type="button" onclick="switchTab(&#39;clients&#39;, document.querySelectorAll(&#39;.mob-tab&#39;)[2])" class="flex flex-col items-center gap-0.5 text-light-on-surface-variant">
+        <span class="material-symbols-outlined text-[20px]">group</span>
+        <span class="font-label text-label-sm">Clientes</span>
+      </button>
+      <a href="../tableau-de-bord/TableauDeBord.html" class="flex flex-col items-center gap-0.5 text-light-on-surface-variant">
+        <span class="material-symbols-outlined text-[20px]">desktop_windows</span>
+        <span class="font-label text-label-sm">Bureau</span>
+      </a>
+    </nav>
+  </div>
+
+  <script>
+    function switchTab(name, btn) {
+      ['orders', 'tasks', 'clients'].forEach(t => {
+        document.getElementById('tab-' + t).hidden = (t !== name);
+      });
+      document.querySelectorAll('.mob-tab').forEach(b => {
+        b.className = 'mob-tab py-2 rounded bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface-variant font-label text-label-md';
+      });
+      if (btn) btn.className = 'mob-tab py-2 rounded bg-light-primary text-light-on-primary font-label text-label-md';
+    }
+
+    function advanceMobileStage(btn, nextLabel) {
+      const card = btn.closest('article');
+      const badge = card.querySelector('.stage-label');
+      badge.textContent = nextLabel;
+      badge.className = 'px-2.5 py-0.5 rounded-full bg-success-container text-on-success-container font-label text-label-sm stage-label';
+      btn.textContent = 'Étape mise à jour : ' + nextLabel;
+      btn.disabled = true;
+      btn.className = 'w-full py-2 rounded bg-light-surface-container-low text-success font-label text-label-md';
+    }
+
+    function filterMobileCards(q) {
+      const val = q.toLowerCase();
+      document.querySelectorAll('.mob-card').forEach(c => {
+        c.hidden = !c.textContent.toLowerCase().includes(val);
+      });
+    }
+
+    function toggleMobileRtl() {
+      const html = document.documentElement;
+      html.setAttribute('dir', html.getAttribute('dir') === 'rtl' ? 'ltr' : 'rtl');
+    }
+  </script>
+
+
+</body></html>

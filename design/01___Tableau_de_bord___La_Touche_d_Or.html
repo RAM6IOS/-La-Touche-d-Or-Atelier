@@ -1,0 +1,793 @@
+<!DOCTYPE html><html lang="fr" dir="ltr"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tableau de bord — La Touche d&#39;Or</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="7e65e485803cca77===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'antique-gold': '#B08D44',
+        'champagne-beige': '#EDE1CF',
+        'warm-ivory': '#FAF7F2',
+        'deep-charcoal': '#1F1E1C',
+        'success': '#276749',
+        'on-success': '#FFFFFF',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#14532D',
+        'warning': '#92400E',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#78350F',
+        'light-primary': '#715517',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#8C6D2E',
+        'light-on-primary-container': '#FFF7EE',
+        'light-secondary': '#605E5B',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#E6E2DE',
+        'light-on-secondary-container': '#31302E',
+        'light-tertiary': '#425983',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#D7E3FF',
+        'light-on-tertiary-container': '#173057',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FCF9F4',
+        'light-on-background': '#1C1C19',
+        'light-surface': '#FCF9F4',
+        'light-surface-dim': '#DCDAD5',
+        'light-surface-bright': '#FCF9F4',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F6F3EE',
+        'light-surface-container': '#F0EDE9',
+        'light-surface-container-high': '#EBE8E3',
+        'light-surface-container-highest': '#E5E2DD',
+        'light-on-surface': '#1C1C19',
+        'light-surface-variant': '#EDE1CF',
+        'light-on-surface-variant': '#4E4639',
+        'light-outline': '#7F7667',
+        'light-outline-variant': '#D1C5B4',
+        'light-inverse-surface': '#31302D',
+        'light-inverse-on-surface': '#F3F0EB',
+        'light-inverse-primary': '#E8C179',
+        'dark-primary': '#E8C179',
+        'dark-on-primary': '#412D00',
+        'dark-primary-container': '#8C6D2E',
+        'dark-on-primary-container': '#FFF7EE',
+        'dark-secondary': '#CAC6C2',
+        'dark-on-secondary': '#31302E',
+        'dark-secondary-container': '#4D4B49',
+        'dark-on-secondary-container': '#E6E2DE',
+        'dark-tertiary': '#B0C7F7',
+        'dark-on-tertiary': '#173057',
+        'dark-tertiary-container': '#2F476F',
+        'dark-on-tertiary-container': '#D7E3FF',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#131411',
+        'dark-on-background': '#E5E2DD',
+        'dark-surface': '#131411',
+        'dark-surface-dim': '#131411',
+        'dark-surface-bright': '#3A3936',
+        'dark-surface-container-lowest': '#0E0E0C',
+        'dark-surface-container-low': '#1C1C19',
+        'dark-surface-container': '#20201D',
+        'dark-surface-container-high': '#2A2A27',
+        'dark-surface-container-highest': '#353532',
+        'dark-on-surface': '#E5E2DD',
+        'dark-surface-variant': '#4E4639',
+        'dark-on-surface-variant': '#D1C5B4',
+        'dark-outline': '#9A8F80',
+        'dark-outline-variant': '#4E4639',
+        'dark-inverse-surface': '#E5E2DD',
+        'dark-inverse-on-surface': '#31302D',
+        'dark-inverse-primary': '#775A1C',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '6px',
+        'md': '10px',
+        'lg': '14px',
+        'xl': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '32px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Playfair"', 'sans-serif'],
+        'headline': ['"Playfair"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-md': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-sm': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&amp;family=Playfair:wght@500;600;700&amp;family=Spline+Sans+Mono:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex bg-light-surface">
+    <!-- Persistent Sidebar -->
+    <aside class="hidden md:flex w-64 shrink-0 min-h-screen bg-deep-charcoal text-light-inverse-on-surface flex-col border-e border-dark-outline-variant">
+      <div class="px-6 py-5 border-b border-dark-outline-variant flex items-center gap-3">
+        <div class="w-9 h-9 rounded bg-antique-gold text-deep-charcoal flex items-center justify-center font-headline font-bold text-title-md shrink-0">
+          TO
+        </div>
+        <div class="min-w-0">
+          <p data-design-text-token="title-md" class="font-headline text-title-md text-light-inverse-on-surface tracking-tight" data-i18n="brandName">La Touche d&#39;Or</p>
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant" data-i18n="brandLoc">Atelier Blida</p>
+        </div>
+      </div>
+
+      <nav class="flex-1 px-3 py-4 flex flex-col gap-1" aria-label="Navigation principale">
+        <a href="../tableau-de-bord/TableauDeBord.html" class="flex items-center gap-3 px-3 py-2.5 rounded bg-light-primary text-light-on-primary transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[20px]">dashboard</span>
+          <span data-design-text-token="label-lg" class="font-label text-label-lg" data-i18n="navDashboard">Tableau de bord</span>
+        </a>
+        <a href="#" onclick="showToast(&#39;Module Clientes prêt — sélectionnez une cliente dans le tableau ci-dessous.&#39;); return false;" class="flex items-center gap-3 px-3 py-2.5 rounded text-dark-on-surface-variant hover:bg-dark-surface-container-high hover:text-light-inverse-on-surface transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[20px]">group</span>
+          <span data-design-text-token="label-lg" class="font-label text-label-lg" data-i18n="navCustomers">Clientes</span>
+        </a>
+        <a href="#" onclick="showToast(&#39;Profils de mesures configurés : Karakou, Blousa, Caftan, Robe Berbère, Gandoura.&#39;); return false;" class="flex items-center gap-3 px-3 py-2.5 rounded text-dark-on-surface-variant hover:bg-dark-surface-container-high hover:text-light-inverse-on-surface transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[20px]">straighten</span>
+          <span data-design-text-token="label-lg" class="font-label text-label-lg" data-i18n="navMeasurements">Mesures</span>
+        </a>
+        <a href="#" onclick="openNewOrderModal(); return false;" class="flex items-center gap-3 px-3 py-2.5 rounded text-dark-on-surface-variant hover:bg-dark-surface-container-high hover:text-light-inverse-on-surface transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[20px]">receipt_long</span>
+          <span data-design-text-token="label-lg" class="font-label text-label-lg" data-i18n="navOrders">Commandes</span>
+        </a>
+        <a href="../production-kanban/ProductionKanban.html" class="flex items-center gap-3 px-3 py-2.5 rounded text-dark-on-surface-variant hover:bg-dark-surface-container-high hover:text-light-inverse-on-surface transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[20px]">view_kanban</span>
+          <span data-design-text-token="label-lg" class="font-label text-label-lg" data-i18n="navProduction">Production</span>
+        </a>
+        <a href="#" onclick="showToast(&#39;Calendrier : 8 rendez-vous prévus cette semaine.&#39;); return false;" class="flex items-center gap-3 px-3 py-2.5 rounded text-dark-on-surface-variant hover:bg-dark-surface-container-high hover:text-light-inverse-on-surface transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[20px]">calendar_month</span>
+          <span data-design-text-token="label-lg" class="font-label text-label-lg" data-i18n="navCalendar">Calendrier</span>
+        </a>
+        <a href="#" onclick="showToast(&#39;Paiements en attente : 185 000 DZD sur 5 dossiers.&#39;); return false;" class="flex items-center gap-3 px-3 py-2.5 rounded text-dark-on-surface-variant hover:bg-dark-surface-container-high hover:text-light-inverse-on-surface transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[20px]">payments</span>
+          <span data-design-text-token="label-lg" class="font-label text-label-lg" data-i18n="navPayments">Paiements</span>
+        </a>
+        <a href="#" onclick="showToast(&#39;Inventaire matériaux : Velours de soie, Fil Fetla or, Perles.&#39;); return false;" class="flex items-center gap-3 px-3 py-2.5 rounded text-dark-on-surface-variant hover:bg-dark-surface-container-high hover:text-light-inverse-on-surface transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[20px]">inventory_2</span>
+          <span data-design-text-token="label-lg" class="font-label text-label-lg" data-i18n="navMaterials">Matériaux</span>
+        </a>
+        <a href="#" onclick="showToast(&#39;Rapports mensuels : 1 420 000 DZD de chiffre d\&#39;affaires en décembre.&#39;); return false;" class="flex items-center gap-3 px-3 py-2.5 rounded text-dark-on-surface-variant hover:bg-dark-surface-container-high hover:text-light-inverse-on-surface transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[20px]">bar_chart</span>
+          <span data-design-text-token="label-lg" class="font-label text-label-lg" data-i18n="navReports">Rapports</span>
+        </a>
+        <a href="#" onclick="showToast(&#39;Paramètres : Rôles &amp; permissions actifs.&#39;); return false;" class="flex items-center gap-3 px-3 py-2.5 rounded text-dark-on-surface-variant hover:bg-dark-surface-container-high hover:text-light-inverse-on-surface transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[20px]">settings</span>
+          <span data-design-text-token="label-lg" class="font-label text-label-lg" data-i18n="navSettings">Paramètres</span>
+        </a>
+      </nav>
+
+      <div class="p-4 border-t border-dark-outline-variant">
+        <div class="rounded bg-dark-surface-container-high p-3 flex flex-col gap-1">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-antique-gold">Accès interne sécurisé</span>
+          <span data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant" id="sidebarRoleHint">Accès complet atelier &amp; finances</span>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main Column -->
+    <div class="flex-1 min-w-0 flex flex-col">
+      <!-- Top Navigation Bar -->
+      <header class="min-h-16 bg-light-surface-container-lowest border-b border-light-outline-variant px-6 py-2 flex flex-wrap items-center justify-between gap-4 sticky top-0 z-20">
+        <!-- Global Search -->
+        <div class="flex-1 min-w-48 max-w-md">
+          <label data-component-id="input-field-search" data-component-type="input-field" data-component-variant="search" class="relative flex items-center">
+            <span class="material-symbols-outlined text-[18px] text-light-on-surface-variant absolute start-3 pointer-events-none" aria-hidden="true">search</span>
+            <input id="globalSearch" type="search" placeholder="Rechercher une cliente, commande LTO-..." oninput="filterRecentOrders(this.value)" class="w-full rounded border border-light-outline-variant bg-light-surface-container-low ps-9 pe-3.5 py-1.5 text-body-md text-light-on-surface placeholder:text-light-outline focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+          </label>
+        </div>
+
+        <!-- Top Actions -->
+        <div class="flex flex-wrap items-center gap-3">
+          <!-- Language / RTL Switcher -->
+          <button type="button" onclick="toggleLanguage()" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded border border-light-outline-variant bg-light-surface-container-low text-light-on-surface hover:bg-light-surface-variant transition-colors duration-state-change" title="Basculer Français / Arabe (RTL)">
+            <span class="material-symbols-outlined text-[18px] text-light-primary">translate</span>
+            <span data-design-text-token="label-md" class="font-label text-label-md whitespace-nowrap" id="langLabel">FR / عربي</span>
+          </button>
+
+          <!-- Quick Action Button -->
+          <button data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" onclick="openNewOrderModal()" class="inline-flex items-center justify-center gap-2 px-4 py-2 rounded bg-light-primary text-light-on-primary hover:bg-light-primary-container focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary transition-colors duration-state-change shrink-0">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">add</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg whitespace-nowrap" data-i18n="quickOrder">Nouvelle commande</span>
+          </button>
+
+          <!-- Notifications -->
+          <div class="relative">
+            <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Notifications" onclick="toggleNotifications()" class="relative inline-flex items-center justify-center w-9 h-9 rounded bg-light-surface-container-lowest text-light-on-surface-variant border border-light-outline-variant hover:bg-light-surface-container-low hover:text-light-on-surface transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-[20px]">notifications</span>
+              <span data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" class="absolute -top-1.5 -end-1.5 inline-flex items-center justify-center min-w-4 h-4 px-1 rounded-full bg-light-error text-light-on-error">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm tabular-nums">3</span>
+              </span>
+            </button>
+            <div id="notifDropdown" hidden class="absolute end-0 mt-2 w-80 bg-light-surface-container-lowest border border-light-outline-variant rounded-md shadow-lg p-3 z-30">
+              <p data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface pb-2 border-b border-light-outline-variant">Alertes atelier</p>
+              <ul class="divide-y divide-light-outline-variant text-body-sm">
+                <li class="py-2.5 flex items-start gap-2">
+                  <span class="material-symbols-outlined text-[18px] text-light-error shrink-0">schedule</span>
+                  <div>
+                    <p class="text-light-on-surface font-medium">Retard broderie Fetla — LTO-2026-0409</p>
+                    <p class="text-light-on-surface-variant">Livraison prévue hier · Mme Meriem Haddad</p>
+                  </div>
+                </li>
+                <li class="py-2.5 flex items-start gap-2">
+                  <span class="material-symbols-outlined text-[18px] text-light-primary shrink-0">event</span>
+                  <div>
+                    <p class="text-light-on-surface font-medium">Essayage aujourd&#39;hui à 14h30</p>
+                    <p class="text-light-on-surface-variant">Karakou Émeraude · Mme Yasmine Benali</p>
+                  </div>
+                </li>
+                <li class="py-2.5 flex items-start gap-2">
+                  <span class="material-symbols-outlined text-[18px] text-warning shrink-0">inventory</span>
+                  <div>
+                    <p class="text-light-on-surface font-medium">Stock bas : Fil Fetla Doré 02</p>
+                    <p class="text-light-on-surface-variant">4 bobines restantes (seuil min. 10)</p>
+                  </div>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- User Profile & Role Switcher -->
+          <div class="relative">
+            <button type="button" onclick="toggleRoleMenu()" class="flex items-center gap-2.5 ps-2 pe-3 py-1 rounded border border-light-outline-variant bg-light-surface-container-low hover:bg-light-surface-variant transition-colors duration-state-change">
+              <div class="w-7 h-7 rounded-full bg-light-primary text-light-on-primary flex items-center justify-center font-label text-label-sm">SB</div>
+              <div class="text-start">
+                <p data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface leading-tight" id="currentUserName">Samira Boudiaf</p>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant leading-tight" id="currentUserRole">Responsable atelier</p>
+              </div>
+              <span class="material-symbols-outlined text-[16px] text-light-on-surface-variant">expand_more</span>
+            </button>
+            <div id="roleDropdown" hidden class="absolute end-0 mt-2 w-64 bg-light-surface-container-lowest border border-light-outline-variant rounded-md shadow-lg p-2 z-30">
+              <p data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant px-2 py-1.5">Changer de rôle (Démo)</p>
+              <button type="button" onclick="switchRole(&#39;Administrateur&#39;, &#39;Nadia Khelifi&#39;, &#39;Accès complet : finances, clientes, paramètres&#39;)" class="w-full text-start px-2.5 py-2 rounded hover:bg-light-surface-container-low text-body-sm text-light-on-surface flex items-center justify-between">
+                <span>Administrateur</span><span class="text-light-on-surface-variant">Total</span>
+              </button>
+              <button type="button" onclick="switchRole(&#39;Responsable atelier&#39;, &#39;Samira Boudiaf&#39;, &#39;Accès production, mesures, commandes&#39;)" class="w-full text-start px-2.5 py-2 rounded hover:bg-light-surface-container-low text-body-sm text-light-on-surface flex items-center justify-between">
+                <span>Responsable atelier</span><span class="text-light-primary">Actif</span>
+              </button>
+              <button type="button" onclick="switchRole(&#39;Couturière&#39;, &#39;Amina Ziani&#39;, &#39;Mesures &amp; fiches techniques uniquement&#39;)" class="w-full text-start px-2.5 py-2 rounded hover:bg-light-surface-container-low text-body-sm text-light-on-surface flex items-center justify-between">
+                <span>Couturière</span><span class="text-light-on-surface-variant">Atelier</span>
+              </button>
+              <button type="button" onclick="switchRole(&#39;Personnel administratif&#39;, &#39;Karim Mansour&#39;, &#39;Accueil, rendez-vous &amp; paiements&#39;)" class="w-full text-start px-2.5 py-2 rounded hover:bg-light-surface-container-low text-body-sm text-light-on-surface flex items-center justify-between">
+                <span>Personnel administratif</span><span class="text-light-on-surface-variant">Gestion</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <!-- Main Workspace -->
+      <main class="flex-1 p-6 flex flex-col gap-6">
+        <!-- Page Title Row -->
+        <div class="flex flex-wrap items-end justify-between gap-4">
+          <div>
+            <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface" data-i18n="pageTitle">Tableau de bord de l&#39;atelier</h1>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant" data-i18n="pageSubtitle">Mercredi 16 décembre 2026 · Maison La Touche d&#39;Or, Blida</p>
+          </div>
+          <div class="flex items-center gap-2">
+            <a href="../production-kanban/ProductionKanban.html" class="inline-flex items-center gap-2 px-3.5 py-2 rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface hover:bg-light-surface-container-low transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-[18px] text-light-primary">view_kanban</span>
+              <span data-design-text-token="label-lg" class="font-label text-label-lg">Ouvrir le tableau Kanban</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- 6 Summary KPI Cards -->
+        <section aria-label="Indicateurs clés" class="grid grid-cols-2 md:grid-cols-3 xl:grid-cols-6 gap-4">
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-4 flex flex-col justify-between gap-2">
+            <div class="flex items-center justify-between gap-2">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant" data-i18n="kpiActive">Commandes en cours</span>
+              <span class="material-symbols-outlined text-[18px] text-light-primary">checkroom</span>
+            </div>
+            <p data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface tabular-nums">24</p>
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-success">+4 cette semaine</span>
+          </article>
+
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-4 flex flex-col justify-between gap-2">
+            <div class="flex items-center justify-between gap-2">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant" data-i18n="kpiNew">Nouvelles commandes</span>
+              <span class="material-symbols-outlined text-[18px] text-light-primary">fiber_new</span>
+            </div>
+            <p data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface tabular-nums">6</p>
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">À confirmer</span>
+          </article>
+
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-4 flex flex-col justify-between gap-2">
+            <div class="flex items-center justify-between gap-2">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant" data-i18n="kpiToDeliver">Commandes à livrer</span>
+              <span class="material-symbols-outlined text-[18px] text-success">local_shipping</span>
+            </div>
+            <p data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface tabular-nums">5</p>
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Sous 7 jours</span>
+          </article>
+
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-4 flex flex-col justify-between gap-2">
+            <div class="flex items-center justify-between gap-2">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant" data-i18n="kpiDelayed">Retards</span>
+              <span class="material-symbols-outlined text-[18px] text-light-error">warning</span>
+            </div>
+            <p data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-error tabular-nums">2</p>
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-error">Action requise</span>
+          </article>
+
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-4 flex flex-col justify-between gap-2">
+            <div class="flex items-center justify-between gap-2">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant" data-i18n="kpiAppointments">Rendez-vous à venir</span>
+              <span class="material-symbols-outlined text-[18px] text-light-primary">event</span>
+            </div>
+            <p data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface tabular-nums">8</p>
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">3 essayages aujourd&#39;hui</span>
+          </article>
+
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-4 flex flex-col justify-between gap-2">
+            <div class="flex items-center justify-between gap-2">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant" data-i18n="kpiPayments">Paiements en attente</span>
+              <span class="material-symbols-outlined text-[18px] text-warning">account_balance_wallet</span>
+            </div>
+            <p data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface tabular-nums">185 000 DZD</p>
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-warning">5 soldes à encaisser</span>
+          </article>
+        </section>
+
+        <!-- Row 2: Recent Orders Table (8 cols) + Today's Tasks (4 cols) -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-stretch">
+          <!-- Commandes récentes -->
+          <section class="lg:col-span-8 bg-light-surface-container-lowest border border-light-outline-variant rounded-md flex flex-col">
+            <div class="px-5 py-4 border-b border-light-outline-variant flex items-center justify-between gap-4">
+              <div>
+                <h2 data-design-text-token="headline-sm" class="font-title text-headline-sm text-light-on-surface">Commandes récentes</h2>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Suivi des créations sur mesure et soldes restants</p>
+              </div>
+              <a href="../production-kanban/ProductionKanban.html" class="text-label-md font-label text-light-primary hover:underline">Voir tout le Kanban</a>
+            </div>
+            <div data-component-id="table-standard" data-component-type="table" data-component-variant="standard" class="overflow-x-auto flex-1">
+              <table class="w-full text-start border-collapse">
+                <thead>
+                  <tr class="bg-light-surface-container-low border-b border-light-outline-variant">
+                    <th scope="col" class="px-4 py-3 text-start"><span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">Référence</span></th>
+                    <th scope="col" class="px-4 py-3 text-start"><span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">Cliente</span></th>
+                    <th scope="col" class="px-4 py-3 text-start"><span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">Tenue</span></th>
+                    <th scope="col" class="px-4 py-3 text-start"><span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">Étape</span></th>
+                    <th scope="col" class="px-4 py-3 text-start"><span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">Livraison</span></th>
+                    <th scope="col" class="px-4 py-3 text-end"><span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">Solde</span></th>
+                  </tr>
+                </thead>
+                <tbody id="recentOrdersBody" class="divide-y divide-light-outline-variant">
+                  <tr class="hover:bg-light-surface-container-low transition-colors duration-state-change">
+                    <td class="px-4 py-3"><span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-primary tabular-nums whitespace-nowrap">LTO-2026-0412</span></td>
+                    <td class="px-4 py-3"><span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">Mme Yasmine Benali</span></td>
+                    <td class="px-4 py-3"><span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Karakou Velours Émeraude</span></td>
+                    <td class="px-4 py-3"><span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" class="inline-flex px-2.5 py-0.5 rounded-full bg-light-surface-variant text-light-on-surface-variant whitespace-nowrap"><span data-design-text-token="label-sm" class="font-label text-label-sm">Essayage</span></span></td>
+                    <td class="px-4 py-3"><span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">20/12/2026</span></td>
+                    <td class="px-4 py-3 text-end"><span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-on-surface tabular-nums whitespace-nowrap">35 000 DZD</span></td>
+                  </tr>
+                  <tr class="hover:bg-light-surface-container-low transition-colors duration-state-change">
+                    <td class="px-4 py-3"><span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-primary tabular-nums whitespace-nowrap">LTO-2026-0415</span></td>
+                    <td class="px-4 py-3"><span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">Mme Kenza Mansouri</span></td>
+                    <td class="px-4 py-3"><span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Caftan Broderie Fetla</span></td>
+                    <td class="px-4 py-3"><span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" class="inline-flex px-2.5 py-0.5 rounded-full bg-light-surface-variant text-light-on-surface-variant whitespace-nowrap"><span data-design-text-token="label-sm" class="font-label text-label-sm">Broderie</span></span></td>
+                    <td class="px-4 py-3"><span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">24/12/2026</span></td>
+                    <td class="px-4 py-3 text-end"><span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-on-surface tabular-nums whitespace-nowrap">50 000 DZD</span></td>
+                  </tr>
+                  <tr class="hover:bg-light-surface-container-low transition-colors duration-state-change">
+                    <td class="px-4 py-3"><span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-primary tabular-nums whitespace-nowrap">LTO-2026-0409</span></td>
+                    <td class="px-4 py-3"><span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">Mme Meriem Haddad</span></td>
+                    <td class="px-4 py-3"><span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Blousa Oranaise Perles</span></td>
+                    <td class="px-4 py-3"><span data-component-id="badge-error" data-component-type="badge" data-component-variant="error" class="inline-flex px-2.5 py-0.5 rounded-full bg-light-error-container text-light-on-error-container whitespace-nowrap"><span data-design-text-token="label-sm" class="font-label text-label-sm">Retard 2j</span></span></td>
+                    <td class="px-4 py-3"><span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-error tabular-nums">15/12/2026</span></td>
+                    <td class="px-4 py-3 text-end"><span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-on-surface tabular-nums whitespace-nowrap">22 000 DZD</span></td>
+                  </tr>
+                  <tr class="hover:bg-light-surface-container-low transition-colors duration-state-change">
+                    <td class="px-4 py-3"><span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-primary tabular-nums whitespace-nowrap">LTO-2026-0418</span></td>
+                    <td class="px-4 py-3"><span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">Mme Sonia Rahmani</span></td>
+                    <td class="px-4 py-3"><span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Robe Berbère Kabyle</span></td>
+                    <td class="px-4 py-3"><span data-component-id="badge-success" data-component-type="badge" data-component-variant="success" class="inline-flex px-2.5 py-0.5 rounded-full bg-success-container text-on-success-container whitespace-nowrap"><span data-design-text-token="label-sm" class="font-label text-label-sm">Prêt à livrer</span></span></td>
+                    <td class="px-4 py-3"><span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">18/12/2026</span></td>
+                    <td class="px-4 py-3 text-end"><span data-design-text-token="mono-md" class="font-mono text-mono-md text-success tabular-nums whitespace-nowrap">0 DZD</span></td>
+                  </tr>
+                  <tr class="hover:bg-light-surface-container-low transition-colors duration-state-change">
+                    <td class="px-4 py-3"><span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-primary tabular-nums whitespace-nowrap">LTO-2026-0420</span></td>
+                    <td class="px-4 py-3"><span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">Mme Lynda Belkacem</span></td>
+                    <td class="px-4 py-3"><span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Gandoura Constantinoise</span></td>
+                    <td class="px-4 py-3"><span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" class="inline-flex px-2.5 py-0.5 rounded-full bg-light-surface-variant text-light-on-surface-variant whitespace-nowrap"><span data-design-text-token="label-sm" class="font-label text-label-sm">Mesures prises</span></span></td>
+                    <td class="px-4 py-3"><span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">29/12/2026</span></td>
+                    <td class="px-4 py-3 text-end"><span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-on-surface tabular-nums whitespace-nowrap">45 000 DZD</span></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </section>
+
+          <!-- Tâches du jour -->
+          <section class="lg:col-span-4 bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-5 flex flex-col gap-4">
+            <div class="flex items-center justify-between gap-2">
+              <h2 data-design-text-token="headline-sm" class="font-title text-headline-sm text-light-on-surface">Tâches du jour</h2>
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-primary tabular-nums" id="tasksCounter">1 / 4 terminées</span>
+            </div>
+            <ul class="flex flex-col gap-3 flex-1">
+              <li class="flex items-start gap-3 p-2.5 rounded bg-light-surface-container-low">
+                <input type="checkbox" checked onchange="updateTaskCount()" class="mt-0.5 rounded border-light-outline text-light-primary focus:ring-light-primary">
+                <div class="text-body-sm">
+                  <p class="font-medium text-light-on-surface line-through">Valider la coupe du Karakou LTO-2026-0412</p>
+                  <p class="text-light-on-surface-variant">Maître Samira · 09h30</p>
+                </div>
+              </li>
+              <li class="flex items-start gap-3 p-2.5 rounded bg-light-surface-container-low">
+                <input type="checkbox" onchange="updateTaskCount()" class="mt-0.5 rounded border-light-outline text-light-primary focus:ring-light-primary">
+                <div class="text-body-sm">
+                  <p class="font-medium text-light-on-surface">Essayage Mme Yasmine Benali</p>
+                  <p class="text-light-on-surface-variant">Salon privé · 14h30</p>
+                </div>
+              </li>
+              <li class="flex items-start gap-3 p-2.5 rounded bg-light-surface-container-low">
+                <input type="checkbox" onchange="updateTaskCount()" class="mt-0.5 rounded border-light-outline text-light-primary focus:ring-light-primary">
+                <div class="text-body-sm">
+                  <p class="font-medium text-light-on-surface">Relancer fournisseur Fil Fetla Blida</p>
+                  <p class="text-light-on-surface-variant">Stock bas · Karim Mansour</p>
+                </div>
+              </li>
+              <li class="flex items-start gap-3 p-2.5 rounded bg-light-surface-container-low">
+                <input type="checkbox" onchange="updateTaskCount()" class="mt-0.5 rounded border-light-outline text-light-primary focus:ring-light-primary">
+                <div class="text-body-sm">
+                  <p class="font-medium text-light-on-surface">Finition perlage Blousa LTO-2026-0409</p>
+                  <p class="text-light-on-surface-variant">Priorité retard · Amina Ziani</p>
+                </div>
+              </li>
+            </ul>
+          </section>
+        </div>
+
+        <!-- Row 3: Production Status Overview (4 cols) + Upcoming Deliveries (4 cols) + Monthly Stats Chart (4 cols) -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-stretch">
+          <!-- Aperçu de la production -->
+          <section class="lg:col-span-4 bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-5 flex flex-col gap-4">
+            <h2 data-design-text-token="headline-sm" class="font-title text-headline-sm text-light-on-surface">Aperçu de la production</h2>
+            <div class="flex flex-col gap-3">
+              <div>
+                <div class="flex justify-between text-body-sm mb-1">
+                  <span class="text-light-on-surface">Coupe &amp; Tissu</span>
+                  <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">5 commandes</span>
+                </div>
+                <div class="w-full h-2 rounded-full bg-light-surface-container-high overflow-hidden"><div class="h-full bg-antique-gold w-1/4 rounded-full"></div></div>
+              </div>
+              <div>
+                <div class="flex justify-between text-body-sm mb-1">
+                  <span class="text-light-on-surface">Couture &amp; Broderie Fetla</span>
+                  <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">10 commandes</span>
+                </div>
+                <div class="w-full h-2 rounded-full bg-light-surface-container-high overflow-hidden"><div class="h-full bg-light-primary w-1/2 rounded-full"></div></div>
+              </div>
+              <div>
+                <div class="flex justify-between text-body-sm mb-1">
+                  <span class="text-light-on-surface">Essayage &amp; Retouches</span>
+                  <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">4 commandes</span>
+                </div>
+                <div class="w-full h-2 rounded-full bg-light-surface-container-high overflow-hidden"><div class="h-full bg-warning w-1/5 rounded-full"></div></div>
+              </div>
+              <div>
+                <div class="flex justify-between text-body-sm mb-1">
+                  <span class="text-light-on-surface">Prêt à livrer</span>
+                  <span class="font-mono text-mono-sm text-success tabular-nums">5 commandes</span>
+                </div>
+                <div class="w-full h-2 rounded-full bg-light-surface-container-high overflow-hidden"><div class="h-full bg-success w-1/4 rounded-full"></div></div>
+              </div>
+            </div>
+          </section>
+
+          <!-- Livraisons à venir & Activité client -->
+          <section class="lg:col-span-4 bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-5 flex flex-col gap-4">
+            <h2 data-design-text-token="headline-sm" class="font-title text-headline-sm text-light-on-surface">Livraisons &amp; Activité récente</h2>
+            <ul class="divide-y divide-light-outline-variant text-body-sm">
+              <li class="py-2.5 flex items-center justify-between gap-2">
+                <div>
+                  <p class="font-medium text-light-on-surface">Robe Berbère · Mme Sonia Rahmani</p>
+                  <p class="text-light-on-surface-variant">Livraison 18/12 · Payé intégralement</p>
+                </div>
+                <span class="px-2 py-0.5 rounded-full bg-success-container text-on-success-container font-label text-label-sm">Prêt</span>
+              </li>
+              <li class="py-2.5 flex items-center justify-between gap-2">
+                <div>
+                  <p class="font-medium text-light-on-surface">Karakou · Mme Yasmine Benali</p>
+                  <p class="text-light-on-surface-variant">Livraison 20/12 · Solde 35 000 DZD</p>
+                </div>
+                <span class="px-2 py-0.5 rounded-full bg-warning-container text-on-warning-container font-label text-label-sm">Acompte</span>
+              </li>
+              <li class="py-2.5 flex items-center justify-between gap-2">
+                <div>
+                  <p class="font-medium text-light-on-surface">Nouvelles mesures · Mme Lynda Belkacem</p>
+                  <p class="text-light-on-surface-variant">Enregistrées il y a 2h par Samira</p>
+                </div>
+                <span class="px-2 py-0.5 rounded-full bg-light-surface-variant text-light-on-surface-variant font-label text-label-sm">Mesures</span>
+              </li>
+            </ul>
+          </section>
+
+          <!-- Statistiques mensuelles des commandes -->
+          <section class="lg:col-span-4 bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-5 flex flex-col justify-between gap-4">
+            <div class="flex items-center justify-between">
+              <div>
+                <h2 data-design-text-token="headline-sm" class="font-title text-headline-sm text-light-on-surface">Statistiques mensuelles</h2>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Commandes livrées (Juil – Déc 2026)</p>
+              </div>
+              <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-primary tabular-nums">+18%</span>
+            </div>
+            <div class="flex items-end justify-between gap-3 h-32 pt-2">
+              <div class="flex-1 flex flex-col items-center gap-1.5">
+                <div class="w-full bg-light-surface-variant rounded-t h-16"></div>
+                <span class="font-label text-label-sm text-light-on-surface-variant">Juil</span>
+              </div>
+              <div class="flex-1 flex flex-col items-center gap-1.5">
+                <div class="w-full bg-light-surface-variant rounded-t h-20"></div>
+                <span class="font-label text-label-sm text-light-on-surface-variant">Août</span>
+              </div>
+              <div class="flex-1 flex flex-col items-center gap-1.5">
+                <div class="w-full bg-light-surface-variant rounded-t h-14"></div>
+                <span class="font-label text-label-sm text-light-on-surface-variant">Sept</span>
+              </div>
+              <div class="flex-1 flex flex-col items-center gap-1.5">
+                <div class="w-full bg-antique-gold rounded-t h-24"></div>
+                <span class="font-label text-label-sm text-light-on-surface-variant">Oct</span>
+              </div>
+              <div class="flex-1 flex flex-col items-center gap-1.5">
+                <div class="w-full bg-antique-gold rounded-t h-20"></div>
+                <span class="font-label text-label-sm text-light-on-surface-variant">Nov</span>
+              </div>
+              <div class="flex-1 flex flex-col items-center gap-1.5">
+                <div class="w-full bg-light-primary rounded-t h-28"></div>
+                <span class="font-label text-label-sm text-light-primary font-semibold">Déc</span>
+              </div>
+            </div>
+          </section>
+        </div>
+      </main>
+    </div>
+  </div>
+
+  <!-- Interactive Modal: Workflow B — Nouvelle Commande -->
+  <div id="newOrderModal" hidden class="fixed inset-0 z-50 bg-deep-charcoal/50 flex items-center justify-center p-4">
+    <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg w-full max-w-lg p-6 flex flex-col gap-5 shadow-xl">
+      <div class="flex items-center justify-between border-b border-light-outline-variant pb-3">
+        <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">Nouvelle commande sur mesure</h3>
+        <button type="button" onclick="closeNewOrderModal()" class="w-8 h-8 rounded flex items-center justify-center text-light-on-surface-variant hover:bg-light-surface-container-low" aria-label="Fermer">
+          <span class="material-symbols-outlined text-[20px]">close</span>
+        </button>
+      </div>
+      <form onsubmit="createDemoOrder(event)" class="flex flex-col gap-4">
+        <label class="flex flex-col gap-1">
+          <span class="font-label text-label-md text-light-on-surface">Cliente</span>
+          <input id="orderClientInput" type="text" required placeholder="Ex. Mme Amel Bouzid" class="rounded border border-light-outline-variant bg-light-surface-container-lowest px-3 py-2 text-body-md">
+        </label>
+        <div class="grid grid-cols-2 gap-4">
+          <label class="flex flex-col gap-1">
+            <span class="font-label text-label-md text-light-on-surface">Catégorie de tenue</span>
+            <select id="orderCatInput" class="rounded border border-light-outline-variant bg-light-surface-container-lowest px-3 py-2 text-body-md">
+              <option>Karakou</option>
+              <option>Caftan</option>
+              <option>Blousa</option>
+              <option>Robe Berbère</option>
+              <option>Gandoura</option>
+            </select>
+          </label>
+          <label class="flex flex-col gap-1">
+            <span class="font-label text-label-md text-light-on-surface">Livraison prévue</span>
+            <input id="orderDateInput" type="text" value="05/01/2027" class="rounded border border-light-outline-variant bg-light-surface-container-lowest px-3 py-2 text-body-md font-mono">
+          </label>
+        </div>
+        <div class="grid grid-cols-2 gap-4">
+          <label class="flex flex-col gap-1">
+            <span class="font-label text-label-md text-light-on-surface">Prix total (DZD)</span>
+            <input id="orderPriceInput" type="number" value="75000" class="rounded border border-light-outline-variant bg-light-surface-container-lowest px-3 py-2 text-body-md font-mono">
+          </label>
+          <label class="flex flex-col gap-1">
+            <span class="font-label text-label-md text-light-on-surface">Acompte versé (DZD)</span>
+            <input id="orderDepositInput" type="number" value="30000" class="rounded border border-light-outline-variant bg-light-surface-container-lowest px-3 py-2 text-body-md font-mono">
+          </label>
+        </div>
+        <div class="flex items-center justify-end gap-3 pt-2 border-t border-light-outline-variant">
+          <button type="button" onclick="closeNewOrderModal()" class="px-4 py-2 rounded border border-light-outline-variant text-light-on-surface font-label text-label-lg hover:bg-light-surface-container-low">Annuler</button>
+          <button type="submit" class="px-4 py-2 rounded bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container">Créer la commande</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Toast feedback -->
+  <div id="toastBar" hidden class="fixed bottom-5 end-5 z-50 bg-deep-charcoal text-light-inverse-on-surface px-4 py-3 rounded-md shadow-lg flex items-center gap-2.5 text-body-sm">
+    <span class="material-symbols-outlined text-[18px] text-antique-gold">check_circle</span>
+    <span id="toastMessage">Action effectuée</span>
+  </div>
+
+  <script>
+    let isRtl = false;
+    const i18nMap = {
+      fr: {
+        brandName: "La Touche d'Or",
+        brandLoc: "Atelier Blida",
+        navDashboard: "Tableau de bord",
+        navCustomers: "Clientes",
+        navMeasurements: "Mesures",
+        navOrders: "Commandes",
+        navProduction: "Production",
+        navCalendar: "Calendrier",
+        navPayments: "Paiements",
+        navMaterials: "Matériaux",
+        navReports: "Rapports",
+        navSettings: "Paramètres",
+        quickOrder: "Nouvelle commande",
+        pageTitle: "Tableau de bord de l'atelier",
+        pageSubtitle: "Mercredi 16 décembre 2026 · Maison La Touche d'Or, Blida",
+        kpiActive: "Commandes en cours",
+        kpiNew: "Nouvelles commandes",
+        kpiToDeliver: "Commandes à livrer",
+        kpiDelayed: "Retards",
+        kpiAppointments: "Rendez-vous à venir",
+        kpiPayments: "Paiements en attente"
+      },
+      ar: {
+        brandName: "اللمسة الذهبية",
+        brandLoc: "ورشة البليدة",
+        navDashboard: "لوحة القيادة",
+        navCustomers: "الزبونات",
+        navMeasurements: "المقاسات",
+        navOrders: "الطلبات",
+        navProduction: "الإنتاج",
+        navCalendar: "التقويم",
+        navPayments: "المدفوعات",
+        navMaterials: "المواد",
+        navReports: "التقارير",
+        navSettings: "الإعدادات",
+        quickOrder: "طلب جديد",
+        pageTitle: "لوحة قيادة الورشة",
+        pageSubtitle: "الأربعاء 16 ديسمبر 2026 · دار اللمسة الذهبية، البليدة",
+        kpiActive: "طلبات قيد التنفيذ",
+        kpiNew: "طلبات جديدة",
+        kpiToDeliver: "طلبات جاهزة للتسليم",
+        kpiDelayed: "تأخيرات",
+        kpiAppointments: "مواعيد قادمة",
+        kpiPayments: "مدفوعات معلقة"
+      }
+    };
+
+    function toggleLanguage() {
+      isRtl = !isRtl;
+      const html = document.documentElement;
+      html.setAttribute('dir', isRtl ? 'rtl' : 'ltr');
+      html.setAttribute('lang', isRtl ? 'ar' : 'fr');
+      const dict = isRtl ? i18nMap.ar : i18nMap.fr;
+      document.querySelectorAll('[data-i18n]').forEach(el => {
+        const key = el.getAttribute('data-i18n');
+        if (dict[key]) el.textContent = dict[key];
+      });
+      showToast(isRtl ? 'Interface basculée en Arabe (RTL)' : 'Interface basculée en Français (LTR)');
+    }
+
+    function toggleNotifications() {
+      const el = document.getElementById('notifDropdown');
+      el.hidden = !el.hidden;
+      document.getElementById('roleDropdown').hidden = true;
+    }
+
+    function toggleRoleMenu() {
+      const el = document.getElementById('roleDropdown');
+      el.hidden = !el.hidden;
+      document.getElementById('notifDropdown').hidden = true;
+    }
+
+    function switchRole(role, name, hint) {
+      document.getElementById('currentUserRole').textContent = role;
+      document.getElementById('currentUserName').textContent = name;
+      document.getElementById('sidebarRoleHint').textContent = hint;
+      document.getElementById('roleDropdown').hidden = true;
+      showToast('Rôle actif : ' + role);
+    }
+
+    function updateTaskCount() {
+      const boxes = document.querySelectorAll('section input[type="checkbox"]');
+      const checked = Array.from(boxes).filter(b => b.checked).length;
+      document.getElementById('tasksCounter').textContent = checked + ' / ' + boxes.length + ' terminées';
+    }
+
+    function filterRecentOrders(query) {
+      const q = query.toLowerCase();
+      document.querySelectorAll('#recentOrdersBody tr').forEach(row => {
+        row.hidden = !row.textContent.toLowerCase().includes(q);
+      });
+    }
+
+    function openNewOrderModal() { document.getElementById('newOrderModal').hidden = false; }
+    function closeNewOrderModal() { document.getElementById('newOrderModal').hidden = true; }
+
+    function createDemoOrder(e) {
+      e.preventDefault();
+      const client = document.getElementById('orderClientInput').value;
+      const cat = document.getElementById('orderCatInput').value;
+      const date = document.getElementById('orderDateInput').value;
+      const total = Number(document.getElementById('orderPriceInput').value) || 0;
+      const deposit = Number(document.getElementById('orderDepositInput').value) || 0;
+      const balance = Math.max(0, total - deposit);
+      const tbody = document.getElementById('recentOrdersBody');
+      const tr = document.createElement('tr');
+      tr.className = 'bg-light-surface-variant/40 hover:bg-light-surface-container-low';
+      tr.innerHTML = `
+        <td class="px-4 py-3"><span class="font-mono text-mono-md text-light-primary tabular-nums">LTO-2026-0421</span></td>
+        <td class="px-4 py-3"><span class="font-body text-body-md font-medium text-light-on-surface">${client}</span></td>
+        <td class="px-4 py-3"><span class="font-body text-body-md text-light-on-surface-variant">${cat}</span></td>
+        <td class="px-4 py-3"><span class="inline-flex px-2.5 py-0.5 rounded-full bg-light-surface-variant text-light-on-surface-variant"><span class="font-label text-label-sm">Nouvelle commande</span></span></td>
+        <td class="px-4 py-3"><span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">${date}</span></td>
+        <td class="px-4 py-3 text-end"><span class="font-mono text-mono-md text-light-on-surface tabular-nums">${balance.toLocaleString('fr-FR')} DZD</span></td>
+      `;
+      tbody.prepend(tr);
+      closeNewOrderModal();
+      showToast('Commande LTO-2026-0421 créée pour ' + client);
+    }
+
+    function showToast(msg) {
+      const bar = document.getElementById('toastBar');
+      document.getElementById('toastMessage').textContent = msg;
+      bar.hidden = false;
+      clearTimeout(window._toastTimer);
+      window._toastTimer = setTimeout(() => { bar.hidden = true; }, 3200);
+    }
+  </script>
+
+
+</body></html>

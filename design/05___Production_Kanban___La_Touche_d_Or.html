@@ -1,0 +1,549 @@
+<!DOCTYPE html><html lang="fr" dir="ltr"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Production Kanban — La Touche d&#39;Or</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="7e65e485803cca77===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'antique-gold': '#B08D44',
+        'champagne-beige': '#EDE1CF',
+        'warm-ivory': '#FAF7F2',
+        'deep-charcoal': '#1F1E1C',
+        'success': '#276749',
+        'on-success': '#FFFFFF',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#14532D',
+        'warning': '#92400E',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#78350F',
+        'light-primary': '#715517',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#8C6D2E',
+        'light-on-primary-container': '#FFF7EE',
+        'light-secondary': '#605E5B',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#E6E2DE',
+        'light-on-secondary-container': '#31302E',
+        'light-tertiary': '#425983',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#D7E3FF',
+        'light-on-tertiary-container': '#173057',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FCF9F4',
+        'light-on-background': '#1C1C19',
+        'light-surface': '#FCF9F4',
+        'light-surface-dim': '#DCDAD5',
+        'light-surface-bright': '#FCF9F4',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F6F3EE',
+        'light-surface-container': '#F0EDE9',
+        'light-surface-container-high': '#EBE8E3',
+        'light-surface-container-highest': '#E5E2DD',
+        'light-on-surface': '#1C1C19',
+        'light-surface-variant': '#EDE1CF',
+        'light-on-surface-variant': '#4E4639',
+        'light-outline': '#7F7667',
+        'light-outline-variant': '#D1C5B4',
+        'light-inverse-surface': '#31302D',
+        'light-inverse-on-surface': '#F3F0EB',
+        'light-inverse-primary': '#E8C179',
+        'dark-primary': '#E8C179',
+        'dark-on-primary': '#412D00',
+        'dark-primary-container': '#8C6D2E',
+        'dark-on-primary-container': '#FFF7EE',
+        'dark-secondary': '#CAC6C2',
+        'dark-on-secondary': '#31302E',
+        'dark-secondary-container': '#4D4B49',
+        'dark-on-secondary-container': '#E6E2DE',
+        'dark-tertiary': '#B0C7F7',
+        'dark-on-tertiary': '#173057',
+        'dark-tertiary-container': '#2F476F',
+        'dark-on-tertiary-container': '#D7E3FF',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#131411',
+        'dark-on-background': '#E5E2DD',
+        'dark-surface': '#131411',
+        'dark-surface-dim': '#131411',
+        'dark-surface-bright': '#3A3936',
+        'dark-surface-container-lowest': '#0E0E0C',
+        'dark-surface-container-low': '#1C1C19',
+        'dark-surface-container': '#20201D',
+        'dark-surface-container-high': '#2A2A27',
+        'dark-surface-container-highest': '#353532',
+        'dark-on-surface': '#E5E2DD',
+        'dark-surface-variant': '#4E4639',
+        'dark-on-surface-variant': '#D1C5B4',
+        'dark-outline': '#9A8F80',
+        'dark-outline-variant': '#4E4639',
+        'dark-inverse-surface': '#E5E2DD',
+        'dark-inverse-on-surface': '#31302D',
+        'dark-inverse-primary': '#775A1C',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '6px',
+        'md': '10px',
+        'lg': '14px',
+        'xl': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '32px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Playfair"', 'sans-serif'],
+        'headline': ['"Playfair"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-md': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-sm': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&amp;family=Playfair:wght@500;600;700&amp;family=Spline+Sans+Mono:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex bg-light-surface">
+    <!-- Persistent Sidebar (Parity with Tableau de bord) -->
+    <aside class="hidden md:flex w-64 shrink-0 min-h-screen bg-deep-charcoal text-light-inverse-on-surface flex-col border-e border-dark-outline-variant">
+      <div class="px-6 py-5 border-b border-dark-outline-variant flex items-center gap-3">
+        <div class="w-9 h-9 rounded bg-antique-gold text-deep-charcoal flex items-center justify-center font-headline font-bold text-title-md shrink-0">
+          TO
+        </div>
+        <div class="min-w-0">
+          <p data-design-text-token="title-md" class="font-headline text-title-md text-light-inverse-on-surface tracking-tight">La Touche d&#39;Or</p>
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">Atelier Blida</p>
+        </div>
+      </div>
+
+      <nav class="flex-1 px-3 py-4 flex flex-col gap-1" aria-label="Navigation principale">
+        <a href="../tableau-de-bord/TableauDeBord.html" class="flex items-center gap-3 px-3 py-2.5 rounded text-dark-on-surface-variant hover:bg-dark-surface-container-high hover:text-light-inverse-on-surface transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[20px]">dashboard</span>
+          <span data-design-text-token="label-lg" class="font-label text-label-lg">Tableau de bord</span>
+        </a>
+        <a href="#" class="flex items-center gap-3 px-3 py-2.5 rounded text-dark-on-surface-variant hover:bg-dark-surface-container-high hover:text-light-inverse-on-surface transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[20px]">group</span>
+          <span data-design-text-token="label-lg" class="font-label text-label-lg">Clientes</span>
+        </a>
+        <a href="#" class="flex items-center gap-3 px-3 py-2.5 rounded text-dark-on-surface-variant hover:bg-dark-surface-container-high hover:text-light-inverse-on-surface transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[20px]">straighten</span>
+          <span data-design-text-token="label-lg" class="font-label text-label-lg">Mesures</span>
+        </a>
+        <a href="#" class="flex items-center gap-3 px-3 py-2.5 rounded text-dark-on-surface-variant hover:bg-dark-surface-container-high hover:text-light-inverse-on-surface transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[20px]">receipt_long</span>
+          <span data-design-text-token="label-lg" class="font-label text-label-lg">Commandes</span>
+        </a>
+        <a href="../production-kanban/ProductionKanban.html" class="flex items-center gap-3 px-3 py-2.5 rounded bg-light-primary text-light-on-primary transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[20px]">view_kanban</span>
+          <span data-design-text-token="label-lg" class="font-label text-label-lg">Production</span>
+        </a>
+        <a href="#" class="flex items-center gap-3 px-3 py-2.5 rounded text-dark-on-surface-variant hover:bg-dark-surface-container-high hover:text-light-inverse-on-surface transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[20px]">calendar_month</span>
+          <span data-design-text-token="label-lg" class="font-label text-label-lg">Calendrier</span>
+        </a>
+        <a href="#" class="flex items-center gap-3 px-3 py-2.5 rounded text-dark-on-surface-variant hover:bg-dark-surface-container-high hover:text-light-inverse-on-surface transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[20px]">payments</span>
+          <span data-design-text-token="label-lg" class="font-label text-label-lg">Paiements</span>
+        </a>
+        <a href="#" class="flex items-center gap-3 px-3 py-2.5 rounded text-dark-on-surface-variant hover:bg-dark-surface-container-high hover:text-light-inverse-on-surface transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[20px]">inventory_2</span>
+          <span data-design-text-token="label-lg" class="font-label text-label-lg">Matériaux</span>
+        </a>
+        <a href="#" class="flex items-center gap-3 px-3 py-2.5 rounded text-dark-on-surface-variant hover:bg-dark-surface-container-high hover:text-light-inverse-on-surface transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[20px]">bar_chart</span>
+          <span data-design-text-token="label-lg" class="font-label text-label-lg">Rapports</span>
+        </a>
+        <a href="#" class="flex items-center gap-3 px-3 py-2.5 rounded text-dark-on-surface-variant hover:bg-dark-surface-container-high hover:text-light-inverse-on-surface transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[20px]">settings</span>
+          <span data-design-text-token="label-lg" class="font-label text-label-lg">Paramètres</span>
+        </a>
+      </nav>
+
+      <div class="p-4 border-t border-dark-outline-variant">
+        <div class="rounded bg-dark-surface-container-high p-3 flex flex-col gap-1">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-antique-gold">Workflow 12 étapes</span>
+          <span data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">Glisser-déposer ou clic pour avancer</span>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main Column -->
+    <div class="flex-1 min-w-0 flex flex-col">
+      <!-- Top Navigation Bar -->
+      <header class="min-h-16 bg-light-surface-container-lowest border-b border-light-outline-variant px-6 py-2 flex flex-wrap items-center justify-between gap-4 sticky top-0 z-20">
+        <div class="flex-1 min-w-48 max-w-md">
+          <label data-component-id="input-field-search" data-component-type="input-field" data-component-variant="search" class="relative flex items-center">
+            <span class="material-symbols-outlined text-[18px] text-light-on-surface-variant absolute start-3 pointer-events-none" aria-hidden="true">search</span>
+            <input type="search" placeholder="Filtrer par référence, cliente ou couturière..." oninput="filterKanban(this.value)" class="w-full rounded border border-light-outline-variant bg-light-surface-container-low ps-9 pe-3.5 py-1.5 text-body-md text-light-on-surface placeholder:text-light-outline focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+          </label>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-3">
+          <button type="button" onclick="toggleRtl()" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded border border-light-outline-variant bg-light-surface-container-low text-light-on-surface hover:bg-light-surface-variant transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[18px] text-light-primary">translate</span>
+            <span data-design-text-token="label-md" class="font-label text-label-md">FR / عربي</span>
+          </button>
+
+          <button type="button" onclick="showToast(&#39;Configuration des 12 étapes de production ouverte&#39;)" class="inline-flex items-center gap-2 px-3.5 py-2 rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface hover:bg-light-surface-container-low transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[18px] text-light-primary">tune</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Personnaliser les étapes</span>
+          </button>
+
+          <div class="flex items-center gap-2.5 ps-2 pe-3 py-1 rounded border border-light-outline-variant bg-light-surface-container-low">
+            <div class="w-7 h-7 rounded-full bg-light-primary text-light-on-primary flex items-center justify-center font-label text-label-sm">SB</div>
+            <div class="text-start">
+              <p data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface leading-tight">Samira Boudiaf</p>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant leading-tight">Responsable atelier</p>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <!-- Main Workspace -->
+      <main class="flex-1 p-6 flex flex-col gap-5 overflow-hidden">
+        <div class="flex flex-wrap items-center justify-between gap-4">
+          <div>
+            <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface">Suivi de production — Tableau Kanban</h1>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Cliquez sur une commande pour saisir les notes d&#39;essayage, enregistrer un paiement ou livrer.</p>
+          </div>
+          <!-- Stage Group Filters -->
+          <div class="flex flex-wrap items-center gap-2">
+            <button type="button" onclick="filterPhase(&#39;all&#39;, this)" class="phase-btn px-3 py-1.5 rounded-full bg-light-primary text-light-on-primary font-label text-label-md">Toutes les étapes (12)</button>
+            <button type="button" onclick="filterPhase(&#39;prep&#39;, this)" class="phase-btn px-3 py-1.5 rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface-variant font-label text-label-md hover:bg-light-surface-variant">Préparation &amp; Coupe</button>
+            <button type="button" onclick="filterPhase(&#39;craft&#39;, this)" class="phase-btn px-3 py-1.5 rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface-variant font-label text-label-md hover:bg-light-surface-variant">Couture &amp; Broderie</button>
+            <button type="button" onclick="filterPhase(&#39;finish&#39;, this)" class="phase-btn px-3 py-1.5 rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface-variant font-label text-label-md hover:bg-light-surface-variant">Essayage &amp; Livraison</button>
+          </div>
+        </div>
+
+        <!-- Horizontal Kanban Board -->
+        <div id="kanbanBoard" class="flex gap-4 overflow-x-auto pb-4 items-start flex-1">
+          <!-- Columns rendered by JS for clean drag-and-drop & live updates -->
+        </div>
+      </main>
+    </div>
+  </div>
+
+  <!-- Interactive Order Detail Drawer (Workflow C & D) -->
+  <div id="orderDrawer" hidden class="fixed inset-0 z-50 bg-deep-charcoal/40 flex justify-end">
+    <div class="w-full max-w-md bg-light-surface-container-lowest border-s border-light-outline-variant min-h-screen p-6 flex flex-col gap-5 overflow-y-auto shadow-xl">
+      <div class="flex items-start justify-between border-b border-light-outline-variant pb-4">
+        <div>
+          <span id="drawerRef" class="font-mono text-mono-md text-light-primary tabular-nums">LTO-2026-0412</span>
+          <h2 id="drawerTitle" class="font-headline text-headline-md text-light-on-surface">Karakou Velours Émeraude</h2>
+          <p id="drawerClient" class="font-body text-body-sm text-light-on-surface-variant">Mme Yasmine Benali · 0554 12 89 34</p>
+        </div>
+        <button type="button" onclick="closeDrawer()" class="w-8 h-8 rounded flex items-center justify-center text-light-on-surface-variant hover:bg-light-surface-container-low" aria-label="Fermer">
+          <span class="material-symbols-outlined text-[20px]">close</span>
+        </button>
+      </div>
+
+      <!-- Stage & Progress -->
+      <div class="bg-light-surface-container-low rounded-md p-4 flex flex-col gap-2">
+        <div class="flex items-center justify-between">
+          <span class="font-label text-label-md text-light-on-surface-variant">Étape actuelle</span>
+          <span id="drawerStage" class="px-2.5 py-0.5 rounded-full bg-light-surface-variant text-light-on-surface-variant font-label text-label-sm">Essayage</span>
+        </div>
+        <div class="flex items-center justify-between text-body-sm">
+          <span class="text-light-on-surface-variant">Couturière assignée</span>
+          <span id="drawerStaff" class="font-medium text-light-on-surface">Maître Samira</span>
+        </div>
+        <div class="flex items-center justify-between text-body-sm">
+          <span class="text-light-on-surface-variant">Livraison prévue</span>
+          <span id="drawerDate" class="font-mono text-mono-sm text-light-on-surface tabular-nums">20/12/2026</span>
+        </div>
+      </div>
+
+      <!-- Measurements & Craft Details -->
+      <div class="flex flex-col gap-2">
+        <h3 class="font-title text-title-md text-light-on-surface">Mesures &amp; Matériaux</h3>
+        <div class="grid grid-cols-3 gap-2 text-center">
+          <div class="p-2 rounded bg-light-surface-container-low border border-light-outline-variant">
+            <span class="block font-label text-label-sm text-light-on-surface-variant">Poitrine</span>
+            <span class="font-mono text-mono-md text-light-on-surface tabular-nums">94 cm</span>
+          </div>
+          <div class="p-2 rounded bg-light-surface-container-low border border-light-outline-variant">
+            <span class="block font-label text-label-sm text-light-on-surface-variant">Taille</span>
+            <span class="font-mono text-mono-md text-light-on-surface tabular-nums">72 cm</span>
+          </div>
+          <div class="p-2 rounded bg-light-surface-container-low border border-light-outline-variant">
+            <span class="block font-label text-label-sm text-light-on-surface-variant">Épaules</span>
+            <span class="font-mono text-mono-md text-light-on-surface tabular-nums">39 cm</span>
+          </div>
+        </div>
+        <p id="drawerCraft" class="text-body-sm text-light-on-surface-variant mt-1">Velours de soie émeraude · Broderie Fetla or traditionnel Blida.</p>
+      </div>
+
+      <!-- Fitting Notes -->
+      <label class="flex flex-col gap-1.5">
+        <span class="font-label text-label-md text-light-on-surface">Notes d&#39;essayage &amp; retouches</span>
+        <textarea id="drawerNotes" rows="3" class="rounded border border-light-outline-variant bg-light-surface-container-lowest p-2.5 text-body-sm text-light-on-surface">Ajuster légèrement les manches (-1 cm) avant finition finale.</textarea>
+      </label>
+
+      <!-- Workflow D: Payment Tracking -->
+      <div class="border-t border-light-outline-variant pt-4 flex flex-col gap-3">
+        <div class="flex items-center justify-between">
+          <h3 class="font-title text-title-md text-light-on-surface">Suivi des paiements</h3>
+          <span id="drawerPayBadge" class="px-2.5 py-0.5 rounded-full bg-warning-container text-on-warning-container font-label text-label-sm">Acompte versé</span>
+        </div>
+        <div class="flex justify-between text-body-sm">
+          <span class="text-light-on-surface-variant">Prix total</span>
+          <span id="drawerTotal" class="font-mono text-mono-md text-light-on-surface tabular-nums">85 000 DZD</span>
+        </div>
+        <div class="flex justify-between text-body-sm">
+          <span class="text-light-on-surface-variant">Acompte &amp; versements</span>
+          <span id="drawerPaid" class="font-mono text-mono-md text-success tabular-nums">50 000 DZD</span>
+        </div>
+        <div class="flex justify-between text-body-md font-semibold border-t border-light-outline-variant pt-2">
+          <span class="text-light-on-surface">Solde restant</span>
+          <span id="drawerBalance" class="font-mono text-mono-md text-light-primary tabular-nums">35 000 DZD</span>
+        </div>
+        <div class="flex gap-2">
+          <input id="addPayInput" type="number" placeholder="Montant DZD" class="flex-1 rounded border border-light-outline-variant px-3 py-1.5 text-body-sm font-mono">
+          <button type="button" onclick="recordPayment()" class="px-3.5 py-1.5 rounded bg-light-surface-variant text-light-on-surface font-label text-label-md hover:bg-antique-gold hover:text-deep-charcoal transition-colors">Encaisser</button>
+        </div>
+      </div>
+
+      <!-- Actions -->
+      <div class="mt-auto pt-4 border-t border-light-outline-variant flex items-center gap-3">
+        <button type="button" onclick="advanceCurrentOrder()" class="flex-1 px-4 py-2.5 rounded bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container transition-colors">
+          Passer à l&#39;étape suivante
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div id="toastBar" hidden class="fixed bottom-5 end-5 z-50 bg-deep-charcoal text-light-inverse-on-surface px-4 py-3 rounded-md shadow-lg flex items-center gap-2.5 text-body-sm">
+    <span class="material-symbols-outlined text-[18px] text-antique-gold">check_circle</span>
+    <span id="toastMessage">Mis à jour</span>
+  </div>
+
+  <script>
+    const STAGES = [
+      { id: 'nouvelle', label: 'Nouvelle commande', phase: 'prep' },
+      { id: 'design', label: 'Consultation confirmée', phase: 'prep' },
+      { id: 'mesures', label: 'Mesures prises', phase: 'prep' },
+      { id: 'tissu', label: 'Tissu sélectionné', phase: 'prep' },
+      { id: 'coupe', label: 'Coupe', phase: 'craft' },
+      { id: 'couture', label: 'Couture', phase: 'craft' },
+      { id: 'broderie', label: 'Broderie', phase: 'craft' },
+      { id: 'essayage', label: 'Essayage', phase: 'finish' },
+      { id: 'retouches', label: 'Retouches', phase: 'finish' },
+      { id: 'finition', label: 'Finition', phase: 'finish' },
+      { id: 'pret', label: 'Prêt à livrer', phase: 'finish' },
+      { id: 'livre', label: 'Livré', phase: 'finish' }
+    ];
+
+    const ORDERS = [
+      { ref: 'LTO-2026-0421', client: 'Mme Amel Bouzid', cat: 'Caftan', title: 'Caftan Satin Duchesse Ivoire', stage: 'nouvelle', staff: 'Nadia Khelifi', date: '05/01/2027', delay: false, total: 95000, paid: 30000, craft: 'Satin duchesse ivoire · Perlage cristal' },
+      { ref: 'LTO-2026-0420', client: 'Mme Lynda Belkacem', cat: 'Gandoura', title: 'Gandoura Constantinoise', stage: 'mesures', staff: 'Samira Boudiaf', date: '29/12/2026', delay: false, total: 65000, paid: 20000, craft: 'Velours grenat · Broderie Mejbed' },
+      { ref: 'LTO-2026-0419', client: 'Mme Salima Toumi', cat: 'Karakou', title: 'Karakou Velours Bleu Nuit', stage: 'coupe', staff: 'Amina Ziani', date: '26/12/2026', delay: false, total: 80000, paid: 40000, craft: 'Velours bleu nuit · Fil Fetla argent' },
+      { ref: 'LTO-2026-0415', client: 'Mme Kenza Mansouri', cat: 'Caftan', title: 'Caftan Broderie Fetla', stage: 'broderie', staff: 'Fatima Benamar', date: '24/12/2026', delay: false, total: 110000, paid: 60000, craft: 'Crêpe de soie champagne · Fetla or' },
+      { ref: 'LTO-2026-0409', client: 'Mme Meriem Haddad', cat: 'Blousa', title: 'Blousa Oranaise Perles', stage: 'broderie', staff: 'Amina Ziani', date: '15/12/2026', delay: true, total: 52000, paid: 30000, craft: 'Mousseline dorée · Perlage main' },
+      { ref: 'LTO-2026-0412', client: 'Mme Yasmine Benali', cat: 'Karakou', title: 'Karakou Velours Émeraude', stage: 'essayage', staff: 'Samira Boudiaf', date: '20/12/2026', delay: false, total: 85000, paid: 50000, craft: 'Velours émeraude · Broderie Fetla or' },
+      { ref: 'LTO-2026-0418', client: 'Mme Sonia Rahmani', cat: 'Robe Berbère', title: 'Robe Berbère Kabyle', stage: 'pret', staff: 'Fatima Benamar', date: '18/12/2026', delay: false, total: 48000, paid: 48000, craft: 'Coton tissé ivoire · Galons multicolores' }
+    ];
+
+    let activePhase = 'all';
+    let searchQuery = '';
+    let selectedOrderRef = null;
+
+    function renderBoard() {
+      const board = document.getElementById('kanbanBoard');
+      board.innerHTML = '';
+      STAGES.filter(s => activePhase === 'all' || s.phase === activePhase).forEach((stage, idx) => {
+        const stageOrders = ORDERS.filter(o => o.stage === stage.id && (
+          !searchQuery ||
+          o.ref.toLowerCase().includes(searchQuery) ||
+          o.client.toLowerCase().includes(searchQuery) ||
+          o.staff.toLowerCase().includes(searchQuery)
+        ));
+        const progressPct = Math.round(((STAGES.findIndex(x => x.id === stage.id) + 1) / STAGES.length) * 100);
+        const col = document.createElement('section');
+        col.className = 'w-72 shrink-0 bg-light-surface-container-low border border-light-outline-variant rounded-md p-3 flex flex-col gap-3';
+        col.ondragover = (e) => e.preventDefault();
+        col.ondrop = (e) => {
+          e.preventDefault();
+          const ref = e.dataTransfer.getData('text/plain');
+          const ord = ORDERS.find(o => o.ref === ref);
+          if (ord) { ord.stage = stage.id; renderBoard(); showToast(ref + ' → ' + stage.label); }
+        };
+        col.innerHTML = `
+          <header class="flex items-center justify-between gap-2 pb-2 border-b border-light-outline-variant">
+            <span class="font-label text-label-md text-light-on-surface font-semibold">${stage.label}</span>
+            <span class="px-2 py-0.5 rounded-full bg-light-surface-container-highest font-mono text-mono-sm text-light-on-surface tabular-nums">${stageOrders.length}</span>
+          </header>
+          <div class="flex flex-col gap-2.5 min-h-[120px]">
+            ${stageOrders.map(o => `
+              <article draggable="true" ondragstart="event.dataTransfer.setData('text/plain', '${o.ref}')" onclick="openDrawer('${o.ref}')"
+                data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive"
+                class="bg-light-surface-container-lowest border ${o.delay ? 'border-light-error' : 'border-light-outline-variant'} rounded p-3.5 flex flex-col gap-2 hover:border-antique-gold cursor-pointer transition-colors">
+                <div class="flex items-center justify-between gap-2">
+                  <span class="font-mono text-mono-sm text-light-primary tabular-nums">${o.ref}</span>
+                  <span class="px-2 py-0.5 rounded-full bg-light-surface-variant text-light-on-surface-variant font-label text-label-sm">${o.cat}</span>
+                </div>
+                <div>
+                  <p class="font-title text-label-lg text-light-on-surface font-semibold">${o.client}</p>
+                  <p class="font-body text-body-sm text-light-on-surface-variant">${o.title}</p>
+                </div>
+                <div class="w-full h-1.5 rounded-full bg-light-surface-container-high overflow-hidden">
+                  <div class="h-full bg-light-primary rounded-full" style="width: ${progressPct}%"></div>
+                </div>
+                <div class="flex items-center justify-between text-body-sm pt-1">
+                  <span class="text-light-on-surface-variant">${o.staff}</span>
+                  ${o.delay
+                    ? '<span class="px-2 py-0.5 rounded-full bg-light-error-container text-light-on-error-container font-label text-label-sm">Retard</span>'
+                    : `<span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">${o.date}</span>`}
+                </div>
+              </article>
+            `).join('')}
+          </div>
+        `;
+        board.appendChild(col);
+      });
+    }
+
+    function filterPhase(phase, btn) {
+      activePhase = phase;
+      document.querySelectorAll('.phase-btn').forEach(b => {
+        b.className = 'phase-btn px-3 py-1.5 rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface-variant font-label text-label-md hover:bg-light-surface-variant';
+      });
+      btn.className = 'phase-btn px-3 py-1.5 rounded-full bg-light-primary text-light-on-primary font-label text-label-md';
+      renderBoard();
+    }
+
+    function filterKanban(q) { searchQuery = q.toLowerCase(); renderBoard(); }
+
+    function openDrawer(ref) {
+      selectedOrderRef = ref;
+      const o = ORDERS.find(x => x.ref === ref);
+      if (!o) return;
+      const stageObj = STAGES.find(s => s.id === o.stage);
+      document.getElementById('drawerRef').textContent = o.ref;
+      document.getElementById('drawerTitle').textContent = o.title;
+      document.getElementById('drawerClient').textContent = o.client;
+      document.getElementById('drawerStage').textContent = stageObj ? stageObj.label : o.stage;
+      document.getElementById('drawerStaff').textContent = o.staff;
+      document.getElementById('drawerDate').textContent = o.date;
+      document.getElementById('drawerCraft').textContent = o.craft;
+      updateDrawerPayment(o);
+      document.getElementById('orderDrawer').hidden = false;
+    }
+
+    function updateDrawerPayment(o) {
+      const bal = Math.max(0, o.total - o.paid);
+      document.getElementById('drawerTotal').textContent = o.total.toLocaleString('fr-FR') + ' DZD';
+      document.getElementById('drawerPaid').textContent = o.paid.toLocaleString('fr-FR') + ' DZD';
+      document.getElementById('drawerBalance').textContent = bal.toLocaleString('fr-FR') + ' DZD';
+      const badge = document.getElementById('drawerPayBadge');
+      if (bal === 0) {
+        badge.textContent = 'Payé intégralement';
+        badge.className = 'px-2.5 py-0.5 rounded-full bg-success-container text-on-success-container font-label text-label-sm';
+      } else {
+        badge.textContent = 'Acompte versé';
+        badge.className = 'px-2.5 py-0.5 rounded-full bg-warning-container text-on-warning-container font-label text-label-sm';
+      }
+    }
+
+    function recordPayment() {
+      const o = ORDERS.find(x => x.ref === selectedOrderRef);
+      const amt = Number(document.getElementById('addPayInput').value) || 0;
+      if (!o || amt <= 0) return;
+      o.paid = Math.min(o.total, o.paid + amt);
+      document.getElementById('addPayInput').value = '';
+      updateDrawerPayment(o);
+      showToast('Paiement de ' + amt.toLocaleString('fr-FR') + ' DZD enregistré');
+    }
+
+    function advanceCurrentOrder() {
+      const o = ORDERS.find(x => x.ref === selectedOrderRef);
+      if (!o) return;
+      const idx = STAGES.findIndex(s => s.id === o.stage);
+      if (idx < STAGES.length - 1) {
+        o.stage = STAGES[idx + 1].id;
+        o.delay = false;
+        openDrawer(o.ref);
+        renderBoard();
+        showToast(o.ref + ' avancée vers ' + STAGES[idx + 1].label);
+      }
+    }
+
+    function closeDrawer() { document.getElementById('orderDrawer').hidden = true; }
+
+    function toggleRtl() {
+      const html = document.documentElement;
+      const next = html.getAttribute('dir') === 'rtl' ? 'ltr' : 'rtl';
+      html.setAttribute('dir', next);
+      showToast(next === 'rtl' ? 'Mode Arabe (RTL) activé' : 'Mode Français (LTR) activé');
+    }
+
+    function showToast(msg) {
+      const bar = document.getElementById('toastBar');
+      document.getElementById('toastMessage').textContent = msg;
+      bar.hidden = false;
+      clearTimeout(window._t);
+      window._t = setTimeout(() => { bar.hidden = true; }, 3000);
+    }
+
+    renderBoard();
+  </script>
+
+
+</body></html>
